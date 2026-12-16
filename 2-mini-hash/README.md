@@ -1,0 +1,1 @@
+Password Policy: For the purpose of the excercise, the password length is set to 11 characters. Each characters is a numeric value [0-9] and has been hashed. Stored passwords are located in  My_passwords.txt
