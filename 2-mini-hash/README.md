@@ -4,5 +4,6 @@ Password Policy: For the purpose of the excercise, the password length is set to
 
 All 10 password hashes cracked — 10/10 recovered med hashcat (MD5 mask-attack).
 11-siffriga numeriska lösenord stod sig inte mot brute force. Had enough, or are you thirsty for more?
+ErikTheFenrir
 
 ![Pwned](pwned.png)
